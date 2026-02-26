@@ -1,0 +1,56 @@
+<div class="main-grid">
+  <div class="exp-card" id="night-mode-box">
+    <input type="checkbox" id="night-mode-checkbox">
+    <label for="night-mode-checkbox" class="switch-btn">Toggle Environment</label>
+<link rel="stylesheet" href="style1.css">
+<link rel="stylesheet" href="js1.js">
+  </div>
+
+  <div class="exp-card">
+    <button class="physics-btn">Push Me</button>
+  </div>
+
+  <div class="exp-card">
+    <div class="input-group">
+      <input type="text" id="mag-input" placeholder=" ">
+      <label for="mag-input">Focus Me</label>
+    </div>
+  </div>
+
+  <div class="exp-card" id="moving-container">
+    <input type="text" id="jumpy" placeholder="Type to shake..." oninput="moveBox()">
+  </div>
+
+  <div class="exp-card">
+    <form>
+      <input type="text" required placeholder="I won't submit empty">
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+
+  <div class="exp-card">
+    <input type="radio" name="tab" id="tab1" checked> <label for="tab1">A</label>
+    <input type="radio" name="tab" id="tab2"> <label for="tab2">B</label>
+    <div class="tab-content">Switching tabs</div>
+  </div>
+
+  <div class="exp-card">
+    <input type="password" oninput="checkStrength(this)" placeholder="Heat Map">
+    <div id="strength-bar"></div>
+  </div>
+
+  <div class="exp-card">
+    <input type="text" class="ghost-input" placeholder="I fade as you type...">
+  </div>
+
+  <div class="exp-card table-exp">
+    <form id="table-form">
+      <input type="text" id="cell-data" placeholder="Enter Data" required>
+      <button type="submit">Add to Table</button>
+    </form>
+    <table id="result-table">
+      <thead><tr><th>Entry Log</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</div>
